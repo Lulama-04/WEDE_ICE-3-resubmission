@@ -1,0 +1,168 @@
+/* Overall page styling */
+body {
+    font-family:sans-serif;
+    background-color: rgb(0, 0, 0);
+    color: rgb(0, 131, 0);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/*Navigation menu styling */
+ul.navigation{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(90, #02871d, #000000);
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/*navigation style horizontal display*/
+ul.navigation li{
+    display: inline-block;
+}
+
+/*navigaion styling of anchor block*/
+ul.navigation li a{
+    display: block;
+    color: #02871d;
+    text-decoration: none;   
+    padding: 14px 20px; 
+    font-weight: bold; 
+    transition: background-color 0.3s, color 0.3s;
+}
+
+ul.navigation li a:hover {
+    background-color: #02871d;           /* Warm color on hover for visual feedback */
+    color:#000000;                          /* Change text to white on hover */
+    border-radius: 8px;                   /* Rounded corners for hovered link */
+}
+
+/*Heading*/
+h1,h2,h3{
+    margin: 20px;
+    color:#02871d;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif ;
+}
+
+/*paragraph*/
+p{
+    font-size: 18px;
+    margin: 15px;
+    color:#02871d;
+}
+
+/*Strong */
+strong{
+    color: #02871d;
+}
+
+/*Container for content blocks*/
+div.container {
+    width: 80%;                            /* Set content block width */
+    margin: 20px auto;                     /* Center block with vertical spacing */
+    background-color: rgba(45, 45, 45, 0.6); /* Soft semi-transparent background */
+    padding: 20px;                         /* Inner spacing */
+    border-radius: 12px;                   /* Rounded corners */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05); /* Shadow for subtle depth */
+}
+
+/*OL content styles*/
+ol.reasons-list{
+    width: 80%;                           /* Limit width to 80% of container */
+    margin: 20px auto;                    /* Center the list horizontally with vertical spacing */
+    background-color: rgba(41, 41, 41, 0.6); /* Light semi-transparent background */
+    padding: 20px;                        /* Inner spacing */
+    border-radius: 12px;                  /* Rounded corners for soft look */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05); /* Subtle shadow for depth */
+    display: table;                       /* Treat list as a block table to help with centering */
+    list-style-position: inside;           /* Numbers are part of text flow */
+    text-align: center;    
+}
+
+ol.content-list li{
+    margin-bottom: 10px;
+}
+
+ul.content-list {
+    display: block;                        /* Standard block display */
+    list-style-type: disc;                 /* Bullet points for unordered list */
+    padding-left: 40px;                    /* Indent bullets from left */
+    margin: 10px auto;                     /* Vertical spacing and centered block */
+    text-align: left;                      /* Keep text left-aligned */
+}
+
+ul.content-list li {
+    margin-bottom: 8px;                    /* Space between items */
+}
+
+table {
+    margin: 20px auto;                     /* Center table with vertical spacing */
+    border-collapse: collapse;             /* Merge table borders */
+    width: 80%;                            /* Table width */
+    background-color: rgba(6, 6, 6, 0.3); /* Light semi-transparent table background */
+}
+
+th, td {
+    border: 1px solid #02500a;            /* Border around table cells */
+    padding: 10px;                         /* Space inside cells */
+    color: #017507;                        /* Text color */
+}
+
+th {
+    background-color: #0b0b0b;            /* Slightly darker background for headers */
+}
+
+img {
+    border-radius: 12px;                   /* Rounded corners for images */
+    margin: 10px 0;                        /* Vertical spacing around images */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Subtle shadow for depth */
+}
+
+/*Form styling */
+form {
+    display: flex;                         /* Use flexbox for form layout */
+    flex-direction: column;                /* Arrange form elements vertically */
+    align-items: flex-start;               /* Align elements to left */
+    margin: 20px auto;                     /* Center form horizontally with spacing */
+    width: 80%;                            /* Form width */
+}
+
+input, textarea {
+    width: 100%;                            /* Full width of form container */
+    padding: 12px;                          /* Inner spacing for inputs */
+    margin-top: 5px;                        /* Space above input */
+    margin-bottom: 15px;                    /* Space below input */
+    border-radius: 8px;                     /* Rounded corners */
+    border: 1px solid #d9c1b2;             /* Border color matching theme */
+    background-color: #fff5ed;              /* Light background */
+    color: #4b3f2f;                         /* Input text color */
+    font-size: 16px;                        /* Slightly larger font */
+}
+
+button {
+    padding: 12px 24px;                     /* Button padding */
+    background-color: #0b0b0b;              /* Warm orange button color */
+    color: #017223;                             /* White text on button */
+    border: none;                            /* Remove default border */
+    border-radius: 8px;                      /* Rounded corners */
+    cursor: pointer;                         /* Cursor shows clickable hand */
+    font-weight: bold;                        /* Bold text for emphasis */
+    transition: background-color 0.3s;       /* Smooth hover transition */
+}
+
+button:hover {
+    color: #000000;
+    background-color: #027e08;              /* Lighter hover color for button */
+}
+
+/*Links styling */
+a {
+    color: #0d0d0d;                         /* Main link color matching theme */
+    text-decoration: none;                  /* Remove underline by default */
+}
+
+a:hover {
+    text-decoration: underline;             /* Underline on hover for visual cue */
+}
